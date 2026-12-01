@@ -32,7 +32,7 @@ Sisa yang belum ada (biar tidak bingung): membuat permintaan pembayaran QR/VA ke
 
 Supabase: buat proyek, jalankan `supabase/schema.sql` di SQL Editor (tabel `orders` + kolom reservasi + fungsi `reserve_ticket` / `pay_ticket` / `release_ticket` / `expire_bookings`), lalu `supabase/content.sql`, lalu `supabase/grants.sql`. RLS aktif: `anon` tidak punya hak, staf admin cuma boleh **baca** orders (untuk tab Penjualan), dan semua tulis order lewat service role di server.
 
-Kalau `schema.sql`/`content.sql` belum dijalankan (atau belum dijalankan ulang setelah ada reservasi), `/api/health` bilang `ok: false` dan checkout jatuh ke **mode demo** (tiket cuma di browser, ditandai jelas di layar).
+Kalau `schema.sql` / `content.sql` / `grants.sql` belum dijalankan (atau belum dijalankan ulang setelah ada reservasi), `/api/health` bilang `ok: false` dan checkout jatuh ke **mode demo** (tiket cuma di browser, ditandai jelas di layar). Gejala lain: semua tabel balik `permission denied for table …` berarti `grants.sql` belum jalan, dan `Could not find the table …` berarti `content.sql` belum jalan.
 
 ## Dashboard panitia
 
