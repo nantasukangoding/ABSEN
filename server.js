@@ -443,7 +443,7 @@ const TYPES = {
   '.woff2': 'font/woff2',
   '.mp4': 'video/mp4'
 };
-const HIDDEN = ['server.js', 'Dockerfile', '.dockerignore', '.env', 'README.md', 'supabase'];
+const HIDDEN = ['server.js', 'Dockerfile', '.dockerignore', '.env', 'README.md', 'HANDOFF.md', 'supabase'];
 
 function serve(req, res, url) {
   let p;

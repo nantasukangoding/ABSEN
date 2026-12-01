@@ -4,6 +4,8 @@ Landing page konser + checkout tiket. Server kecil Node tanpa dependency, data t
 
 ## Buat yang lanjutin (baca ini dulu)
 
+Ringkasan cepat buat yang baru pegang repo: **[HANDOFF.md](HANDOFF.md)**.
+
 Repo ini **tidak** membawa `.env` — semua kunci ada di luar git. Jadi setelah clone, situsnya langsung jalan dalam **mode demo** (tiket cuma tersimpan di browser). Supaya benar-benar jalan, urutannya begini:
 
 1. `cp .env.example .env`, lalu isi (atau daftarkan lewat API keys di app):
